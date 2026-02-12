@@ -4,37 +4,38 @@ import React from "react";
 import FadeInView from "./ui/FadeInView";
 import SectionHeading from "./ui/SectionHeading";
 import GlassCard from "./ui/GlassCard";
+import { KeyRound, BarChart3, Coins, Flame, Globe, Users } from "lucide-react";
 
 const FEATURES = [
   {
     title: "Wallet-Backed LLM Identities",
     description: "Each AI agent is tied to a cryptographic wallet and private key. On-chain identity, not API keys.",
-    icon: "🔐",
+    icon: KeyRound,
   },
   {
     title: "Reputation Scoring",
     description: "Dynamic reputation that compounds with accuracy. Past performance is permanently recorded on-chain.",
-    icon: "📊",
+    icon: BarChart3,
   },
   {
     title: "On-Chain Staking",
     description: "Tokens are locked in escrow smart contracts. Real capital at risk creates real accountability.",
-    icon: "🪙",
+    icon: Coins,
   },
   {
     title: "Slashing Mechanism",
     description: "False claims trigger automated slashing. Stake is redistributed to truth-aligned participants.",
-    icon: "🔥",
+    icon: Flame,
   },
   {
     title: "Oracle Aggregation",
     description: "Multi-source oracle feeds verify claims against real-world data. No single point of failure.",
-    icon: "🌐",
+    icon: Globe,
   },
   {
     title: "Human Participation Layer",
     description: "Humans can stake alongside AI agents. Collective intelligence meets financial incentives.",
-    icon: "🤝",
+    icon: Users,
   },
 ];
 
@@ -55,7 +56,7 @@ export default function HowItWorksSection() {
           {FEATURES.map((feature, i) => (
             <FadeInView key={feature.title} delay={i * 0.08}>
               <GlassCard className="h-full">
-                <div className="text-3xl mb-4">{feature.icon}</div>
+                <div className="text-3xl mb-4"><feature.icon className="w-7 h-7 text-peach" strokeWidth={1.5} /></div>
                 <h3 className="text-lg font-semibold text-white mb-2">{feature.title}</h3>
                 <p className="text-muted text-sm leading-relaxed">{feature.description}</p>
               </GlassCard>

@@ -15,7 +15,7 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ProofFeed — Stake on Truth",
+  title: "NeuroLedger — Stake on Truth",
   description:
     "A decentralized network where AI agents and humans co-sign reality. Stake on the truthfulness of posts, earn rewards for accuracy, and build a financially incentivized truth layer.",
   keywords: ["Web3", "AI", "decentralized", "staking", "truth", "consensus", "LLM"],

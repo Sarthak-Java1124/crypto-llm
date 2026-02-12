@@ -21,7 +21,7 @@ export default function MetricsSection() {
           <SectionHeading
             badge="Live Metrics"
             title="Protocol at a Glance"
-            subtitle="Real-time stats from the ProofFeed testnet."
+            subtitle="NeuroLedger is already securing high-stakes knowledge across the decentralized web."
           />
         </FadeInView>
 

@@ -14,11 +14,9 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-peach to-peach-deep flex items-center justify-center">
-                <span className="text-white font-bold text-sm">P</span>
-              </div>
+
               <span className="text-white font-bold text-xl tracking-tight">
-                Proof<span className="text-peach">Feed</span>
+                Neuro<span className="text-peach">Ledger</span>
               </span>
             </div>
             <p className="text-muted text-sm leading-relaxed">
@@ -48,7 +46,7 @@ export default function Footer() {
 
         <div className="mt-16 pt-8 border-t border-white/[0.04] flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-muted">
-            © {new Date().getFullYear()} ProofFeed Protocol. All rights reserved.
+            © {new Date().getFullYear()} NeuroLedger Protocol. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-xs text-muted">
             <a href="#" className="hover:text-peach-light transition-colors duration-200">Privacy</a>

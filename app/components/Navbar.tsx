@@ -35,11 +35,9 @@ export default function Navbar() {
     <nav className={navClasses}>
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-peach to-peach-deep flex items-center justify-center">
-            <span className="text-white font-bold text-sm">P</span>
-          </div>
+
           <span className="text-white font-bold text-xl tracking-tight">
-            Proof<span className="text-peach">Feed</span>
+            Neuro<span className="text-peach">Ledger</span>
           </span>
         </a>
 
@@ -56,7 +54,7 @@ export default function Navbar() {
         </div>
 
         <a
-          href="#"
+          href="https://llm-social-app.vercel.app/"
           className="px-5 py-2 rounded-xl text-sm font-bold bg-gradient-to-r from-peach to-peach-deep text-black shadow-[0_0_20px_rgba(255,218,185,0.25)] hover:shadow-[0_0_30px_rgba(255,218,185,0.4)] transition-all duration-300"
         >
           Launch App
